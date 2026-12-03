@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>My College Portal</title>
+
+<style>
+body {
+    background-color: lightgrey;
+    font-family: Arial;
+}
+
+header {
+    background-color: navy;
+    color: white;
+    text-align: center;
+    padding: 10px;
+}
+
+nav {
+    background-color: grey;
+    padding: 10px;
+}
+
+nav a {
+    color: white;
+    margin: 10px;
+}
+
+section {
+    background-color: white;
+    margin: 15px;
+    padding: 10px;
+    border: 1px solid black;
+}
+
+h2 {
+    color: blue;
+}
+
+button {
+    background-color: blue;
+    color: white;
+    padding: 8px;
+}
+
+input {
+    padding: 7px;
+    margin: 5px;
+}
+
+textarea {
+    margin: 5px;
+}
+
+footer {
+    background-color: grey;
+    color: white;
+    text-align: center;
+    padding: 5px;
+}
+</style>
+
+</head>
+
+<body>
+
+<header>
+<h1>My College Student Portal</h1>
+<p>Welcome Students</p>
+</header>
+
+<nav>
+<a href="#home">Home</a>
+<a href="#attendance">Attendance</a>
+<a href="#time">Timetable</a>
+<a href="#notice">Notice</a>
+<a href="#feedback">Feedback</a>
+</nav>
+
+<section id="home">
+<h2>Student Details</h2>
+
+<p>Name: Your Name</p>
+<p>Course: B.Tech</p>
+<p>Semester: 1</p>
+<p>Roll No: 101</p>
+
+<button onclick="alert('Welcome Student')">
+Click Me
+</button>
+</section>
+
+<section id="attendance">
+<h2>Attendance Details</h2>
+
+<p>Programming - 75%</p>
+<p>Maths - 80%</p>
+<p>Physics - 70%</p>
+<p>English - 85%</p>
+
+<button onclick="alert('Attendance Checked')">
+Check Attendance
+</button>
+
+</section>
+
+<section id="time">
+<h2>Time Table</h2>
+
+<p>Monday - Programming</p>
+<p>Tuesday - Maths</p>
+<p>Wednesday - Physics</p>
+<p>Thursday - English</p>
+<p>Friday - Computer Lab</p>
+
+</section>
+
+<section id="notice">
+<h2>Notice Board</h2>
+
+<p>1. Exams are coming soon.</p>
+<p>2. Submit assignments on time.</p>
+<p>3. College will remain closed on Sunday.</p>
+
+</section>
+
+<section id="feedback">
+<h2>Feedback Form</h2>
+
+<form onsubmit="showmsg(event)">
+
+Name:
+<br>
+<input type="text" placeholder="Enter name" required>
+<br><br>
+
+Feedback:
+<br>
+<textarea placeholder="Write something" required></textarea>
+<br><br>
+
+<button type="submit">Submit</button>
+
+</form>
+
+<p id="msg"></p>
+
+</section>
+
+<footer>
+<p>My College Portal</p>
+</footer>
+
+
+</body>
+</html>
+
+
+
+
+
+
+
+
+

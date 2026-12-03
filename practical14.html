@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Foodie Hub</title>
+
+    <style>
+
+        body {
+            background-color: #ffe6cc;
+            font-family: Arial;
+            margin: 5px;
+        }
+
+        header {
+            background-color: brown;
+            color: white;
+            text-align: center;
+            padding: 15px;
+        }
+
+        nav {
+            background-color: orange;
+            padding: 15px;
+            display: flex;
+            justify-content: space-around;
+            gap: 15px;
+        }
+
+        nav a {
+            color: black;
+            text-decoration: none;
+            font-size: 17px;
+        }
+
+        h2 {
+            color: darkred;
+            text-align: center;
+        }
+
+        .container {
+            display: flex;
+            flex-direction: row;
+            flex-wrap: wrap;
+            justify-content: space-around;
+            align-items: center;
+            gap: 15px;
+            padding: 15px;
+        }
+
+        .food {
+            background-color: #fffafa;
+            border: 2px solid brown;
+            padding: 15px;
+            width: 220px;
+            flex: 1 1 220px;
+            text-align: center;
+            margin: 5px;
+        }
+
+        .food h3 {
+            color: orangered;
+        }
+
+        .food p {
+            font-size: 16px;
+        }
+
+        .food:hover {
+            background-color: lightyellow;
+        }
+
+        button {
+            background-color: brown;
+            color: white;
+            padding: 8px;
+            border: none;
+            cursor: pointer;
+        }
+
+        button:hover {
+            background-color: red;
+        }
+
+        footer {
+            background-color: brown;
+            color: white;
+            text-align: center;
+            padding: 10px;
+        }
+
+        @media screen and (max-width: 600px) {
+
+            nav {
+                flex-direction: column;
+                align-items: center;
+            }
+
+            .container {
+                flex-direction: column;
+            }
+
+            .food {
+                width: 80%;
+            }
+
+        }
+
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <h1>🍕 FOODIE HUB 🍔</h1>
+        <p>Welcome to our Food Shop</p>
+        <p>Good Food and Good Mood!</p>
+    </header>
+
+    <nav>
+        <a href="#">Home</a>
+        <a href="#menu">Menu</a>
+        <a href="#about">About Us</a>
+        <a href="#contact">Contact</a>
+    </nav>
+<h2 id="menu">OUR FOOD MENU</h2>
+
+    <p style="text-align:center;">
+        Here are some tasty food items
+    </p>
+
+    <div class="container">
+
+        <div class="food">
+            <h3>🍕 Pizza</h3>
+            <p>Cheese pizza with vegetables.</p>
+            <p>Price: Rs. 200</p>
+            <button>Order Now</button>
+        </div>
+
+        <div class="food">
+            <h3>🍔 Burger</h3>
+            <p>Fresh burger with cheese.</p>
+            <p>Price: Rs. 120</p>
+            <button>Order Now</button>
+        </div>
+
+        <div class="food">
+            <h3>🥪 Sandwich</h3>
+            <p>Grilled vegetable sandwich.</p>
+            <p>Price: Rs. 100</p>
+            <button>Order Now</button>
+        </div>
+
+        <div class="food">
+            <h3>🍝 Pasta</h3>
+            <p>White sauce creamy pasta.</p>
+            <p>Price: Rs. 180</p>
+            <button>Order Now</button>
+        </div>
+
+        <div class="food">
+            <h3>🍟 French Fries</h3>
+            <p>Crispy and salted fries.</p>
+            <p>Price: Rs. 90</p>
+            <button>Order Now</button>
+        </div>
+
+    <h2 id="about">ABOUT US</h2>
+
+    <p style="text-align:center;">
+        Foodie Hub is a small food website.
+        We provide tasty food at affordable prices.
+    </p>
+
+    <footer id="contact">
+        <p>Thank you for visiting our website!</p>
+        <p>Email: foodiehub@gmail.com</p>
+        
+    </footer>
+
+</body>
+</html>

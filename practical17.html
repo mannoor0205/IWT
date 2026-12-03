@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Toy World</title>
+
+<style>
+
+body {
+    margin: 0;
+    font-family: Arial;
+    background-color: #fff2cc;
+}
+
+header {
+    background-color: orange;
+    text-align: center;
+    padding: 15px;
+    color: white;
+}
+
+nav {
+    background-color: black;
+    padding: 15px;
+    text-align: center;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 15px;
+}
+
+nav a:hover {
+    color: yellow;
+}
+
+h2 {
+    text-align: center;
+    color: purple;
+}
+
+.ball-area {
+    height: 220px;
+    background-color: lightblue;
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+}
+
+.ball {
+    width: 60px;
+    height: 60px;
+    background-color: red;
+    border-radius: 50%;
+    margin-top: 10px;
+    animation: bounce 1s infinite;
+}
+
+@keyframes bounce {
+    0% {
+        transform: translateY(0);
+    }
+
+    50% {
+        transform: translateY(140px);
+    }
+
+    100% {
+        transform: translateY(0);
+    }
+}
+
+.toys {
+    display: flex;
+    justify-content: space-around;
+    flex-wrap: wrap;
+}
+
+.card {
+    background-color: white;
+    width: 200px;
+    margin: 20px;
+    padding: 15px;
+    text-align: center;
+    border: 2px solid orange;
+    border-radius: 10px;
+    transition: 0.5s;
+}
+
+.card:hover {
+    
+    background-color: lightyellow;
+}
+
+.toy {
+    font-size: 65px;
+}
+
+button {
+    background-color: orange;
+    border: none;
+    padding: 10px;
+    cursor: pointer;
+    transition: 0.4s;
+}
+
+button:hover {
+    background-color: purple;
+    color: white;
+   
+}
+
+.offer {
+    background-color: pink;
+    text-align: center;
+    padding: 20px;
+    margin: 20px;
+    animation: colorchange 2s infinite alternate;
+}
+
+@keyframes colorchange {
+    from {
+        background-color: pink;
+    }
+
+    to {
+        background-color: lightblue;
+    }
+}
+
+footer {
+    background-color: black;
+    color: white;
+    text-align: center;
+    padding: 15px;
+}
+
+</style>
+</head>
+
+<body>
+
+<header>
+    <h1>TOY WORLD</h1>
+    <p>Welcome to the world of toys!</p>
+</header>
+
+<nav>
+    <a href="#">Home</a>
+    <a href="#">Toys</a>
+    <a href="#">Offers</a>
+    <a href="#">Contact</a>
+</nav>
+
+<h2>Look at the Bouncing Ball!</h2>
+
+<div class="ball-area">
+    <div class="ball"></div>
+</div>
+
+<h2>Our Toys</h2>
+
+<div class="toys">
+
+    <div class="card">
+        <div class="toy">🧸</div>
+        <h3>Teddy Bear</h3>
+        <p>A cute and soft teddy bear.</p>
+        <p>Price: Rs. 500</p>
+        <button>Buy Now</button>
+    </div>
+
+    <div class="card">
+        <div class="toy">🚗</div>
+        <h3>Toy Car</h3>
+        <p>A small racing toy car.</p>
+        <p>Price: Rs. 300</p>
+        <button>Buy Now</button>
+    </div>
+
+    <div class="card">
+        <div class="toy">⚽</div>
+        <h3>Football</h3>
+        <p>A colourful football for kids.</p>
+        <p>Price: Rs. 250</p>
+        <button>Buy Now</button>
+    </div>
+
+</div>
+
+<div class="offer">
+    <h2>BIG TOY SALE!</h2>
+    <p>Get 20% discount on all toys!</p>
+    <button>Shop Now</button>
+</div>
+
+<footer>
+    <p>Toy World | Thank You For Visiting!</p>
+</footer>
+
+</body>
+</html>
