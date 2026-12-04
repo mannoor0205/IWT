@@ -1,0 +1,28 @@
+
+        body {
+            background-color: beige;
+            font-family: Arial;
+        }
+
+        h1 {
+            color: brown;
+            text-align: center;
+        }
+
+        p {
+            color: darkgreen;
+            font-size: 18px;
+        }
+
+        .book {
+            background-color: white;
+            margin: 20px;
+            padding: 15px;
+            border: 2px solid brown;
+        }
+
+        #offer {
+            color: red;
+            text-align: center;
+        }
+    
